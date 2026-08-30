@@ -53,4 +53,3 @@ xcodebuild \
 - 不提交 `DerivedData`、用户级 Xcode 状态或构建产物。
 - 提交应聚焦单一目的；除非任务明确要求，不创建提交、不重写历史。
 - 提交前检查 `git status`、`git diff` 和验证结果，避免纳入无关文件。
-
